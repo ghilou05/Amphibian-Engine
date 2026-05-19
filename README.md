@@ -1,3 +1,5 @@
+Credit to my teammate that prefers to remain un-named for writing this README
+
 # Amphibian Engine
 ## Virtual pet that lives inside your browser whilst indexing the sites that you browse.
 Our project is a chrome browser extension that sends the sites that you browse to a server, along with title data, keywords, and links in the page. Your frog companion will grow in size as time passes onwards as you index more pages. We intend this to be a fun concept to encourage people to index information which could be used in a search engine or other format. An example of this is featured as part of our project, that searches through available links based on keywords from pages. 
