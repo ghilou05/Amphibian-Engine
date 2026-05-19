@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    width: 550px;
+    height: 250px;
+}
+
+h2 {
+    text-shadow: 2px 2px white;
+}
+
+#openSearchEngine {
+    position: absolute;
+    top: 0;
+}
+
+#header {
+    position: fixed;
+    left: 0;
+    top:0; 
+}
+
+#imageContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 300px;
+    position: relative;
+}
+
+#sprite {
+    width: 50px;
+    height: auto;
+    position: absolute;
+    left: 52vw;
+    top: 45vh;
+    transform-origin: center center; 
+    transform: translate(-50%, -50%);
+}
+
+#pageCounter {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    /* background-color: #f1f1f1; */
+    padding: 10px;
+    font-size: 14px;
+}
+
+#yearCounter {
+    position: fixed;
+    top: 0;
+    left: 34vw;
+    /* background-color: #f1f1f1; */
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+
+#ageCounter {
+    position: fixed;
+    top: 0;
+    right: 37vw;
+    /* background-color: #f1f1f1; */
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
+
+#changeImage {
+    position: fixed;
+    top: 0;
+    right: 50vw;
+    
+}
